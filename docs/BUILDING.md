@@ -59,6 +59,11 @@ FlashMe has no menu. It runs whatever DS code the Slot-2 cart holds, such as a f
 
 It picks the version from the original firmware ID that the installer saved, and keeps your MAC address, Wi-Fi calibration, Wi-Fi settings and user settings. Keep the version it picks. Select changes it, and nothing stops you from choosing the other model's firmware.
 
+> [!CAUTION]
+> Restore Lite v6 only if your console came with it. `noflashme` does not write the end of Lite v6, so any other console is left with a white screen and without FlashMe's recovery code.
+>
+> On a DS Lite with an unknown original version, `noflashme` suggests Lite v6. Turn the console off and restore your own backup with [`fwManager`](https://github.com/Wokann/CFW-Suite/releases/latest) instead.
+
 ## Firmware only
 
 `--firmware-only` builds only `out/firmware/`, without installers. You must type `yes` to start it.
@@ -76,7 +81,7 @@ The images in `out/firmware/` have blank user settings, so they start first-boot
 
 ## Firmware research
 
-[dsofw](https://github.com/Wokann/dsofw) documents the original firmware and its addresses. Its [v5](https://github.com/Wokann/dsofw/blob/master/include/official_v5_sym.inc) and [v7](https://github.com/Wokann/dsofw/blob/master/include/official_v7_sym.inc) maps match the ones used here. See also its [technical notes](https://github.com/Wokann/dsofw/blob/master/TECHNICAL.md) and the [Wokann DS firmware toolset](WOKANN-TOOLSET.md).
+[dsofw](https://github.com/Wokann/dsofw) documents the original firmware and its addresses. Its [v5](https://github.com/Wokann/dsofw/blob/master/syms/official_v5.sym) and [v7](https://github.com/Wokann/dsofw/blob/master/syms/official_v7.sym) maps match the ones used here. See also its [technical notes](https://github.com/Wokann/dsofw/blob/master/TECHNICAL.md) and the [Wokann DS firmware toolset](WOKANN-TOOLSET.md).
 
 ## Reporting a problem
 
