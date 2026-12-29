@@ -81,7 +81,7 @@ The images in `out/firmware/` have blank user settings, so they start first-boot
 
 ## Firmware research
 
-[dsofw](https://github.com/Wokann/dsofw) documents the original firmware and its addresses. Its [v5](https://github.com/Wokann/dsofw/blob/master/syms/official_v5.sym) and [v7](https://github.com/Wokann/dsofw/blob/master/syms/official_v7.sym) maps match the ones used here. See also its [technical notes](https://github.com/Wokann/dsofw/blob/master/TECHNICAL.md) and the [Wokann DS firmware toolset](WOKANN-TOOLSET.md).
+[dsofw](https://github.com/Wokann/dsofw) documents the original firmware and its addresses. Its [v5](https://github.com/Wokann/dsofw/blob/eb50dd8ff968b3020d1bde3aef27b049776e9473/syms/official_v5.sym) and [v7](https://github.com/Wokann/dsofw/blob/eb50dd8ff968b3020d1bde3aef27b049776e9473/syms/official_v7.sym) maps match the ones used here. See also its [technical notes](https://github.com/Wokann/dsofw/blob/eb50dd8ff968b3020d1bde3aef27b049776e9473/TECHNICAL.md) and the [Wokann DS firmware toolset](WOKANN-TOOLSET.md).
 
 ## Reporting a problem
 
