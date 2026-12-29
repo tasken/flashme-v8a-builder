@@ -8,11 +8,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential ca-certificates cmake git \
     && rm -rf /var/lib/apt/lists/*
 
+# Fetch each pin by hash: upstream force-pushes, and a clone skips dropped commits.
 RUN git clone https://github.com/Wokann/dscfw.git /src/dscfw && \
+    git -C /src/dscfw fetch origin "${DSCFW_REF}" && \
     git -C /src/dscfw checkout --detach "${DSCFW_REF}" && \
-    git clone --recurse-submodules --branch flashme-arm-immediate-encoding \
-      --single-branch https://github.com/Wokann/armips.git /tmp/armips && \
+    git clone https://github.com/Wokann/armips.git /tmp/armips && \
+    git -C /tmp/armips fetch origin "${ARMIPS_REF}" && \
     git -C /tmp/armips checkout --detach "${ARMIPS_REF}" && \
+    git -C /tmp/armips submodule update --init --recursive && \
     cmake -S /tmp/armips -B /tmp/armips-build \
       -DCMAKE_BUILD_TYPE=Release \
       -DARMIPS_USE_STD_FILESYSTEM=ON && \
